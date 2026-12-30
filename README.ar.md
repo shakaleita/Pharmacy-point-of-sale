@@ -2,6 +2,10 @@
 
 # نظام نقاط بيع الصيدليات
 
+
+![مخطط آلية عمل Pharmacy POS](docs/portfolio-cover.svg)
+
+
 **الحلول الرقمية 9 | مختبر هندسة البرمجيات**
 
 [النسخة الإنجليزية](README.md) · [الشفرة المصدرية](https://github.com/shakaleita/Pharmacy-point-of-sale) · [تحميل المشروع](https://github.com/shakaleita/Pharmacy-point-of-sale/archive/refs/heads/main.zip) · [نتائج الاختبارات](https://github.com/shakaleita/Pharmacy-point-of-sale/actions)
