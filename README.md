@@ -1,5 +1,9 @@
 # Pharmacy Point of Sale
 
+
+![Pharmacy POS — documented workflow diagram](docs/portfolio-cover.svg)
+
+
 [العربية](README.ar.md) · English edition
 
 <!-- DS9-discovery -->
