@@ -1,5 +1,7 @@
 # Pharmacy Point of Sale
 
+[العربية](README.ar.md) · English edition
+
 <!-- DS9-discovery -->
 **Pharmacy POS software in C# and .NET — source code, local demo and automated tests.**
 
