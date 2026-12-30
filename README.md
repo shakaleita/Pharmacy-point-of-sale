@@ -1,5 +1,11 @@
 # Pharmacy Point of Sale
 
+<!-- DS9-discovery -->
+**Pharmacy POS software in C# and .NET — source code, local demo and automated tests.**
+
+Pharmacy retail inventory, stock-aware checkout and decimal-safe pricing; no prescriptions or live payments. Includes a browser workspace, terminal mode and guided engineering tour. A focused learning and portfolio project, not a production management system.
+<!-- /DS9-discovery -->
+
 <!-- DS9-tour-intro -->
 **A checkout should not sell stock that isn't available.**
 
